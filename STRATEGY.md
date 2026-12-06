@@ -1,0 +1,1 @@
+One sharp sentence aimed at the review-debt cost of AI coding agents: it reframes "productivity" as an invoice, which is specific, defensible, and controversial enough to score on all four judging criteria without hedging.
